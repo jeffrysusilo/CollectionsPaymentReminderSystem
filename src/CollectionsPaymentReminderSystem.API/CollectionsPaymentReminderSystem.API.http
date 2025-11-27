@@ -1,0 +1,6 @@
+@CollectionsPaymentReminderSystem.API_HostAddress = http://localhost:5114
+
+GET {{CollectionsPaymentReminderSystem.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

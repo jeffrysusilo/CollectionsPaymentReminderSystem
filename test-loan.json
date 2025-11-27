@@ -1,0 +1,9 @@
+{
+  "customerId": 1,
+  "loanNumber": "LN2025001",
+  "productCode": "KTA",
+  "principalAmount": 10000000,
+  "startDate": "2025-01-01",
+  "tenorMonths": 12,
+  "interestRate": 12.5
+}
